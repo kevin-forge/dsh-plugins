@@ -1,0 +1,8 @@
+{
+  "name": "dsh-plugins",
+  "private": true,
+  "description": "这是一个多插件仓库，在packages目录下存放dsh插件，无法直接在根目录安装使用。This is a multi-plugin repository. The DSH plugins are stored under the packages directory, so they cannot be installed or used directly from the repository root.",
+  "workspaces": [
+    "packages/*"
+  ]
+}
