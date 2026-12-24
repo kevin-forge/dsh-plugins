@@ -1,0 +1,11 @@
+node_modules/
+lib/
+dist/
+.idea/
+.vs/
+*.zip
+*.7z
+*.tgz
+*.log
+.DS_Store
+Thumbs.db

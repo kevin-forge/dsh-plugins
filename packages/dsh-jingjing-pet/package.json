@@ -1,0 +1,86 @@
+{
+  "name": "@kevin-forge/dsh-jingjing-pet",
+  "version": "1.30.0",
+  "private": true,
+  "type": "module",
+  "description": "Jingjing, a clingy little whale-maid companion that lives inside DeepSeek Harness. Standard 3D uses five supplied views and blinks naturally on its front view; Simulated 3D uses twenty supplied images (five front expression poses plus fifteen counter-clockwise rotation frames) while Standard 3D stays selectable. Simple Mode keeps the previous 1:1 artwork card with a gentle float, pointer tilt, and automatic blink, and Outfit Mode is rebuilt from three supplied artwork references. Settings group related features into switchable lists that rotate automatically when several are enabled.",
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "preview.webp",
+    "preview-gallery.webp",
+    "preview-mix-tip.webp",
+    "ScreenShot_1.png",
+    "ScreenShot_2.png",
+    "ScreenShot_3.png",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kevin-forge/dsh-plugins.git",
+    "directory": "packages/dsh-jingjing-pet",
+    "branch": "main"
+  },
+  "homepage": "https://github.com/kevin-forge/dsh-plugins/blob/main/packages/dsh-jingjing-pet/README.md",
+  "bugs": {
+    "url": "https://github.com/kevin-forge/dsh-plugins/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "desktop-pet",
+    "companion",
+    "dsh-jingjing-pet",
+    "dsh-pet",
+    "jingjing-pet",
+    "whale-pet",
+    "dafeiyu-pet"
+  ],
+  "author": "kevin wang",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.2",
+    "node": ">=24.22.3"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.3.0-rc.2"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/dsh": ">=0.3.0-rc.2"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/build.mjs && node tests/run-tests.mjs",
+    "prepublishOnly": "node scripts/build.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

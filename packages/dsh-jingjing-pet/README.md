@@ -50,6 +50,16 @@ dsh plugin --profile web add <GitHub-Release 插件包名.tgz下载链接>
 
 注意：Web 版本对应的 profile 为 `web`，请勿误用 `--profile desktop`（对应桌面版）。
 
+### 方式三：DSH Web（安装npm插件包）
+
+在终端执行以下命令，从 npm 安装插件包到 web profile：
+
+```
+dsh plugin --profile web add @kevin-forge/dsh-jingjing-pet
+```
+
+注意：此方式同样使用 `web` profile；`@kevin-forge/dsh-jingjing-pet` 是插件的 npm 包名。
+
 安装完成后开启插件即可生效。
 
 ## 开发与测试
